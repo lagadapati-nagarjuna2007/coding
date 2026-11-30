@@ -62,6 +62,7 @@ This repository is automatically updated with my accepted LeetCode submissions u
 | [0344-reverse-string](https://github.com/lagadapati-nagarjuna2007/coding/tree/master/0344-reverse-string) |
 | [0680-valid-palindrome-ii](https://github.com/lagadapati-nagarjuna2007/coding/tree/master/0680-valid-palindrome-ii) |
 | [0844-backspace-string-compare](https://github.com/lagadapati-nagarjuna2007/coding/tree/master/0844-backspace-string-compare) |
+| [0876-middle-of-the-linked-list](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0876-middle-of-the-linked-list/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -309,4 +310,8 @@ This repository is automatically updated with my accepted LeetCode submissions u
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0394-decode-string](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0394-decode-string/) | Medium |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0876-middle-of-the-linked-list](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0876-middle-of-the-linked-list/) | Easy |
 <!---LeetCode Topics End-->
