@@ -13,8 +13,6 @@ public:
     ListNode* removeNthFromEnd(ListNode* head, int n) {
         ListNode *slow=head;
         ListNode *fast=head;
-        if(n>0&&head->next==NULL)
-        return NULL;
         while(n>0&&fast->next!=NULL)
         {
             fast=fast->next;
@@ -27,7 +25,9 @@ public:
         }
         if(n>0)
         {
+            ListNode *temp=head;
             head=head->next;
+            delete temp;
             return head;
         }
         ListNode *temp=slow;
