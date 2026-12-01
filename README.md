@@ -314,6 +314,7 @@ This repository is automatically updated with my accepted LeetCode submissions u
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0206-reverse-linked-list](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0206-reverse-linked-list/) | Easy |
 | [0394-decode-string](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0394-decode-string/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
@@ -321,6 +322,7 @@ This repository is automatically updated with my accepted LeetCode submissions u
 | [0019-remove-nth-node-from-end-of-list](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0141-linked-list-cycle](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0142-linked-list-cycle-ii/) | Medium |
+| [0206-reverse-linked-list](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0206-reverse-linked-list/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0876-middle-of-the-linked-list/) | Easy |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
