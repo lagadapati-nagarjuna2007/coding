@@ -67,6 +67,7 @@ This repository is automatically updated with my accepted LeetCode submissions u
 | [0680-valid-palindrome-ii](https://github.com/lagadapati-nagarjuna2007/coding/tree/master/0680-valid-palindrome-ii) |
 | [0844-backspace-string-compare](https://github.com/lagadapati-nagarjuna2007/coding/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0876-middle-of-the-linked-list/) | Easy |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -231,6 +232,7 @@ This repository is automatically updated with my accepted LeetCode submissions u
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/1249-minimum-remove-to-make-valid-parentheses/) | Medium |
 | [1381-design-a-stack-with-increment-operation](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/1381-design-a-stack-with-increment-operation/) | Medium |
 | [1544-make-the-string-great](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/1544-make-the-string-great/) | Easy |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/2696-minimum-string-length-after-removing-substrings/) | Easy |
 ## Monotonic Stack
 | Problem Name | Difficulty |
@@ -328,6 +330,7 @@ This repository is automatically updated with my accepted LeetCode submissions u
 | [0206-reverse-linked-list](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0206-reverse-linked-list/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0876-middle-of-the-linked-list/) | Easy |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
