@@ -63,6 +63,7 @@ This repository is automatically updated with my accepted LeetCode submissions u
 | [0125-valid-palindrome](https://github.com/lagadapati-nagarjuna2007/coding/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0142-linked-list-cycle-ii/) | Medium |
+| [0143-reorder-list](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0143-reorder-list/) | Medium |
 | [0189-rotate-array](https://github.com/lagadapati-nagarjuna2007/coding/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0344-reverse-string](https://github.com/lagadapati-nagarjuna2007/coding/tree/master/0344-reverse-string) |
@@ -216,6 +217,7 @@ This repository is automatically updated with my accepted LeetCode submissions u
 | [0032-longest-valid-parentheses](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0042-trapping-rain-water](https://github.com/lagadapati-nagarjuna2007/coding/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/lagadapati-nagarjuna2007/coding/tree/master/0084-largest-rectangle-in-histogram) |
+| [0143-reorder-list](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0143-reorder-list/) | Medium |
 | [0150-evaluate-reverse-polish-notation](https://github.com/lagadapati-nagarjuna2007/coding/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0225-implement-stack-using-queues](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0227-basic-calculator-ii](https://github.com/lagadapati-nagarjuna2007/coding/tree/master/0227-basic-calculator-ii) |
@@ -322,6 +324,7 @@ This repository is automatically updated with my accepted LeetCode submissions u
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0021-merge-two-sorted-lists/) | Easy |
+| [0143-reorder-list](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0143-reorder-list/) | Medium |
 | [0206-reverse-linked-list](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0206-reverse-linked-list/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0394-decode-string](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0394-decode-string/) | Medium |
@@ -335,6 +338,7 @@ This repository is automatically updated with my accepted LeetCode submissions u
 | [0092-reverse-linked-list-ii](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0092-reverse-linked-list-ii/) | Medium |
 | [0141-linked-list-cycle](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0142-linked-list-cycle-ii/) | Medium |
+| [0143-reorder-list](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0143-reorder-list/) | Medium |
 | [0206-reverse-linked-list](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0206-reverse-linked-list/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0876-middle-of-the-linked-list/) | Easy |
