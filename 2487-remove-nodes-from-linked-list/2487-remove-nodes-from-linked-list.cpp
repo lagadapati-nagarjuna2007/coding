@@ -13,36 +13,28 @@ public:
     ListNode* removeNodes(ListNode* head) {
         if(head==NULL||head->next==NULL)
         return head;
-        stack<int>st;
+        vector<int>nums;
         ListNode *dummy=new ListNode(0);
         ListNode *prev=dummy;
         ListNode *curr=head;
         while(curr!=NULL)
         {
-            while(!st.empty()&&curr->val>st.top())
+            while(!nums.empty()&&curr->val>nums.back())
             {
-                st.pop();
+                nums.pop_back();
             }
-            st.push(curr->val);
+            nums.push_back(curr->val);
             curr=curr->next;
         }
-        vector<int>nums(st.size());
-        int i=st.size()-1;
-        while(!st.empty())
-        {
-            nums[i]=st.top();
-            st.pop();
-            i--;
-        }
+        int i=0;
         curr=head;
-        int j=0;
         while(curr!=NULL)
         {
-            if(curr->val==nums[j])
+            if(curr->val==nums[i])
             {
                 prev->next=curr;
                 prev=prev->next;
-                j++;
+                i++;
             }
             curr=curr->next;
         }
