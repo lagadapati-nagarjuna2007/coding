@@ -240,6 +240,7 @@ This repository is automatically updated with my accepted LeetCode submissions u
 | [1381-design-a-stack-with-increment-operation](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/1381-design-a-stack-with-increment-operation/) | Medium |
 | [1544-make-the-string-great](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/1544-make-the-string-great/) | Easy |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
+| [2487-remove-nodes-from-linked-list](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/2487-remove-nodes-from-linked-list/) | Medium |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/2696-minimum-string-length-after-removing-substrings/) | Easy |
 ## Monotonic Stack
 | Problem Name | Difficulty |
@@ -251,6 +252,7 @@ This repository is automatically updated with my accepted LeetCode submissions u
 | [0496-next-greater-element-i](https://github.com/lagadapati-nagarjuna2007/coding/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/lagadapati-nagarjuna2007/coding/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/lagadapati-nagarjuna2007/coding/tree/master/0739-daily-temperatures) |
+| [2487-remove-nodes-from-linked-list](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/2487-remove-nodes-from-linked-list/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -330,6 +332,7 @@ This repository is automatically updated with my accepted LeetCode submissions u
 | [0206-reverse-linked-list](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0206-reverse-linked-list/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0394-decode-string](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0394-decode-string/) | Medium |
+| [2487-remove-nodes-from-linked-list](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/2487-remove-nodes-from-linked-list/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -347,6 +350,7 @@ This repository is automatically updated with my accepted LeetCode submissions u
 | [0234-palindrome-linked-list](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
+| [2487-remove-nodes-from-linked-list](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/2487-remove-nodes-from-linked-list/) | Medium |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
