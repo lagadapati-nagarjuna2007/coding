@@ -66,6 +66,7 @@ This repository is automatically updated with my accepted LeetCode submissions u
 | [0141-linked-list-cycle](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0143-reorder-list](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0143-reorder-list/) | Medium |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0189-rotate-array](https://github.com/lagadapati-nagarjuna2007/coding/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0344-reverse-string](https://github.com/lagadapati-nagarjuna2007/coding/tree/master/0344-reverse-string) |
@@ -132,6 +133,7 @@ This repository is automatically updated with my accepted LeetCode submissions u
 | [0150-evaluate-reverse-polish-notation](https://github.com/lagadapati-nagarjuna2007/coding/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/lagadapati-nagarjuna2007/coding/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/lagadapati-nagarjuna2007/coding/tree/master/0162-find-peak-element) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0189-rotate-array](https://github.com/lagadapati-nagarjuna2007/coding/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/lagadapati-nagarjuna2007/coding/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/lagadapati-nagarjuna2007/coding/tree/master/0238-product-of-array-except-self) |
@@ -264,6 +266,7 @@ This repository is automatically updated with my accepted LeetCode submissions u
 | [0074-search-a-2d-matrix](https://github.com/lagadapati-nagarjuna2007/coding/tree/master/0074-search-a-2d-matrix) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/lagadapati-nagarjuna2007/coding/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/lagadapati-nagarjuna2007/coding/tree/master/0162-find-peak-element) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/lagadapati-nagarjuna2007/coding/tree/master/0209-minimum-size-subarray-sum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/lagadapati-nagarjuna2007/coding/tree/master/0240-search-a-2d-matrix-ii) |
 | [0410-split-array-largest-sum](https://github.com/lagadapati-nagarjuna2007/coding/tree/master/0410-split-array-largest-sum) |
