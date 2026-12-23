@@ -71,6 +71,7 @@ This repository is automatically updated with my accepted LeetCode submissions u
 | [0234-palindrome-linked-list](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0283-move-zeroes](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/lagadapati-nagarjuna2007/coding/tree/master/0344-reverse-string) |
+| [0647-palindromic-substrings](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0647-palindromic-substrings/) | Medium |
 | [0680-valid-palindrome-ii](https://github.com/lagadapati-nagarjuna2007/coding/tree/master/0680-valid-palindrome-ii) |
 | [0844-backspace-string-compare](https://github.com/lagadapati-nagarjuna2007/coding/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0876-middle-of-the-linked-list/) | Easy |
@@ -88,6 +89,7 @@ This repository is automatically updated with my accepted LeetCode submissions u
 | [0394-decode-string](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0394-decode-string/) | Medium |
 | [0402-remove-k-digits](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0402-remove-k-digits/) | Medium |
 | [0438-find-all-anagrams-in-a-string](https://github.com/lagadapati-nagarjuna2007/coding/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0647-palindromic-substrings](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0647-palindromic-substrings/) | Medium |
 | [0680-valid-palindrome-ii](https://github.com/lagadapati-nagarjuna2007/coding/tree/master/0680-valid-palindrome-ii) |
 | [0844-backspace-string-compare](https://github.com/lagadapati-nagarjuna2007/coding/tree/master/0844-backspace-string-compare) |
 | [0856-score-of-parentheses](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0856-score-of-parentheses/) | Medium |
@@ -217,6 +219,7 @@ This repository is automatically updated with my accepted LeetCode submissions u
 | [0032-longest-valid-parentheses](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0042-trapping-rain-water](https://github.com/lagadapati-nagarjuna2007/coding/tree/master/0042-trapping-rain-water) |
 | [0410-split-array-largest-sum](https://github.com/lagadapati-nagarjuna2007/coding/tree/master/0410-split-array-largest-sum) |
+| [0647-palindromic-substrings](https://github.com/lagadapati-nagarjuna2007/coding/tree/main/0647-palindromic-substrings/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
