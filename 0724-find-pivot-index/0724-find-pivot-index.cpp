@@ -1,24 +1,23 @@
 class Solution {
 public:
     int pivotIndex(vector<int>& nums) {
-        int i,total=0,right_sum=0,left=0;
-        for(i=0;i<nums.size();i++)
+       int total_sum=0,i,right_sum=0,left_sum=0;
+       for(i=0;i<nums.size();i++)
+       {
+        total_sum+=nums[i];
+       } 
+       for(i=0;i<nums.size();i++)
         {
-            total+=nums[i];
-        }
-        for(i=0;i<nums.size();i++)
-        {
-            right_sum=total-left-nums[i];
-            if(left==right_sum)
+            right_sum=total_sum-left_sum-nums[i];
+            if(left_sum==right_sum)
             {
                 return i;
             }
             else
             {
-                left+=nums[i];
+                left_sum+=nums[i];
             }
         }
         return -1;
-
     }
 };
