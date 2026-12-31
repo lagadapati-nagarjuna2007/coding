@@ -3,7 +3,7 @@ public:
     bool isAnagram(string s, string t) {
         if(s.size()!=t.size())
         return false;
-        unordered_map<int,int>mp;
+        unordered_map<char,int>mp;
         int i;
         for(i=0;i<s.size();i++)
         {
