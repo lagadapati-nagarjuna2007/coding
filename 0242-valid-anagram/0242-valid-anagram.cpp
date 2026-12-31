@@ -1,0 +1,25 @@
+class Solution {
+public:
+    bool isAnagram(string s, string t) {
+        if(s.size()!=t.size())
+        return false;
+        unordered_map<int,int>mp;
+        int i;
+        for(i=0;i<s.size();i++)
+        {
+            mp[s[i]]++;
+        }
+        for(i=0;i<t.size();i++)
+        {
+            if(mp.find(t[i])!=mp.end())
+            {
+                mp[t[i]]--;
+            if(mp[t[i]]==0)
+            {
+                mp.erase(t[i]);
+            }
+            }
+        }
+        return mp.empty();
+    }
+};
